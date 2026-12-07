@@ -28,15 +28,56 @@ El proyecto utiliza cuatro tablas relacionadas:
 | `ventas` | Registro de operaciones comerciales. |
 | `detalle_venta` | Productos, cantidades y precios de cada venta. |
 
+### Diagrama entidad-relación
+
+El siguiente diagrama representa la estructura de la base de datos y las relaciones entre sus tablas.
+
+[Ver diagrama entidad-relación](docs/database_relationships.md)
+
 ## Análisis comerciales
 
-El proyecto incluye los siguientes análisis:
+El proyecto incluye cinco análisis desarrollados mediante consultas SQL:
 
-1. **Ventas por cliente:** identifica el gasto total y las unidades compradas por cada cliente.
-2. **Ranking de productos:** identifica los productos más vendidos y sus ingresos.
-3. **Ventas por categoría:** compara el rendimiento comercial de cada categoría.
-4. **Ingresos mensuales:** analiza las ventas y los ingresos según el periodo.
-5. **Detalle de ventas:** muestra los productos incluidos en cada operación.
+### 1. Ventas por cliente
+
+Identifica el gasto total y las unidades compradas por cada cliente.
+
+![Ventas por cliente](docs/screenshots/01_sales_by_customer.png)
+
+### 2. Ranking de productos
+
+Identifica los productos más vendidos y sus ingresos generados.
+
+![Ranking de productos](docs/screenshots/02_product_ranking.png)
+
+### 3. Ventas por categoría
+
+Compara el rendimiento comercial de cada categoría de productos.
+
+![Ventas por categoría](docs/screenshots/03_sales_by_category.png)
+
+### 4. Ingresos mensuales
+
+Analiza las ventas completadas, unidades vendidas e ingresos según el periodo.
+
+![Ingresos mensuales](docs/screenshots/04_monthly_sales.png)
+
+### 5. Detalle de ventas
+
+Muestra el detalle de las transacciones, incluyendo clientes, productos, cantidades, precios y estados de las ventas.
+
+![Detalle de ventas](docs/screenshots/05_sales_details.png)
+
+## Resultados y hallazgos
+
+A partir de las consultas realizadas se identificaron los siguientes resultados:
+
+- **Cliente con mayor gasto:** Carlos Mendoza, con S/ 1,070.
+- **Producto con más unidades vendidas:** Mouse Logitech, con 5 unidades.
+- **Categoría con mayores ingresos:** Periféricos, con S/ 865.
+- **Ingresos de enero de 2026:** S/ 2,755, correspondientes a 5 ventas completadas y 15 unidades vendidas.
+
+Estos resultados permiten comprender el comportamiento comercial de la tienda y demostrar cómo SQL puede utilizarse para transformar datos en información útil para la toma de decisiones.
 
 ## Vistas SQL
 
@@ -68,6 +109,13 @@ novatech-analytics/
 │   └── 05_sales_details.sql
 │
 └── docs/
+    ├── database_relationships.md
+    └── screenshots/
+        ├── 01_sales_by_customer.png
+        ├── 02_product_ranking.png
+        ├── 03_sales_by_category.png
+        ├── 04_monthly_sales.png
+        └── 05_sales_details.png
 ```
 
 ## Cómo ejecutar el proyecto
